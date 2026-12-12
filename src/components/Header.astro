@@ -1,0 +1,133 @@
+---
+import "../style/global.css";
+
+const Logo = "../assets/Logo.svg";
+---
+
+<header>
+  <a href="/">
+    <img src={Logo} alt="logo" />
+  </a>
+  <nav>
+    <ul class="menu">
+      <li>
+        <a href="/olkort">ØLKORT</a>
+      </li>
+      <li>
+        <a href="/events">SJOV & SAMVÆR</a>
+      </li>
+      <li>
+        <a href="/omos">OM OS</a>
+      </li>
+    </ul>
+    <button class="burger" aria-label="menu">
+      <span class="line"></span>
+      <span class="line"></span>
+      <span class="line"></span>
+    </button>
+  </nav>
+</header>
+
+<style>
+  header {
+    display: flex;
+    padding: 14px 30px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 1000;
+
+    background-color: var(--header-bg);
+    box-shadow: var(--header-shadow);
+  }
+
+  img {
+    height: 60px;
+  }
+
+  ul {
+    display: flex;
+    gap: 50px;
+  }
+
+  li {
+    list-style: none;
+  }
+
+  /* burger */
+
+  .burger {
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    display: none;
+  }
+
+  .burger .line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--header-text);
+    box-shadow: var(--header-text-shadow);
+    margin-bottom: 5px;
+    transition: 0.2s linear;
+  }
+
+  @media (max-width: 1000px) {
+    header img {
+      width: 250px;
+    }
+
+    .menu {
+      display: none;
+    }
+
+    .burger {
+      display: block;
+      background-color: transparent;
+      border: 0;
+    }
+
+    .burger.active .line:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+      transition: 0.2s linear;
+    }
+
+    .burger.active .line:nth-child(2) {
+      opacity: 0;
+      transition: 0.15s linear;
+    }
+
+    .burger.active .line:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+      transition: 0.2s linear;
+    }
+
+    nav.active .menu {
+      display: block;
+      background-color: var(--header-bg);
+      border: var(--color-moerk-blaa) solid 3px;
+      position: absolute;
+      top: 92px;
+      right: 0px;
+      box-shadow: 5px 10px 10px rgb(0, 0, 0, 0.5);
+      z-index: 100;
+    }
+
+    .menu li {
+      padding: 7px 15px;
+      justify-self: center;
+    }
+  }
+</style>
+
+<script>
+  const burger = document.querySelector(".burger");
+  const nav = document.querySelector("nav");
+
+  burger.addEventListener("click", burgerClick);
+  function burgerClick() {
+    burger.classList.toggle("active");
+    nav.classList.toggle("active");
+  }
+</script>

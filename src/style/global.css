@@ -8,8 +8,9 @@
   --bg-box: #2e2d38;
 
   --header-bg: rgba(29, 49, 64, 0.5);
+  --header-shadow: 0px 5px 4px 0 rgba(0, 0, 0, 0.25);
   --header-text: #ffbb00;
-  --header-text-shadow: 2px 0 2px #82290c;
+  --header-text-shadow: 2px 0 2px #f95300;
   --header-text-hover: #f95300;
   --header-text-hover-shadow: 1px 0 2px #f95300;
 
@@ -136,21 +137,47 @@ p.ol-beskrivelse {
 
 /*************** btn ***************/
 
-a.header {
+header nav a {
   /* X */
   font-family: var(--font-montserrat);
   font-size: 20px;
-  font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-medium);
   line-height: normal;
   letter-spacing: 1px;
+  text-decoration: none;
+  cursor: pointer;
 
   color: var(--header-text);
-  text-shadow: 2px 0 2px #82290c;
+  text-shadow: var(--header-text-shadow);
+}
+
+header nav a:hover {
+  color: var(--header-text-hover);
+  text-shadow: var(--header-text-hover-shadow);
+}
+
+header nav a.active {
+  color: var(--header-text-hover);
+  text-shadow: var(--header-text-hover-shadow);
 }
 
 button,
 a.btn {
   /* X */
+  font-family: var(--font-oso);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: var(--font-weight-semibold);
+  line-height: normal;
+  letter-spacing: 0.18px;
+  text-decoration: none;
+  cursor: pointer;
+
+  color: var(--btn-text);
+}
+
+button.active,
+a.btn.active {
   font-family: var(--font-oso);
   font-size: 18px;
   font-style: normal;
