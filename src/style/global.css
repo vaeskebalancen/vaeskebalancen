@@ -1,0 +1,164 @@
+:root {
+  /*************** colors ***************/
+
+  --text-copy: #f7d172;
+  --text-copy-hover: #ff6f0a;
+
+  --bg: #1e4864;
+  --bg-box: #2e2d38;
+
+  --header-bg: rgba(29, 49, 64, 0.5);
+  --header-text: #ffbb00;
+  --header-text-shadow: 2px 0 2px #82290c;
+  --header-text-hover: #f95300;
+  --header-text-hover-shadow: 1px 0 2px #f95300;
+
+  --footer-text: #92c9e7;
+  --footer-logo: rgba(88, 136, 165, 0.15);
+
+  --btn-bg: #f7d172;
+  --btn-text: #000;
+  --btn-border: 2px solid #000000;
+  --btn-shadow: 5px 5px 2px 0 rgba(0, 0, 0, 0.5);
+  --btn-hover-shadow: 5px 5px 2px 0 rgba(0, 0, 0, 0.5) inset;
+  --btn-activ-bg: #ffbb00;
+
+  /*************** fonts-family ***************/
+
+  --font-montserrat: "montserrat", sans-serif;
+  --font-bricolage: "bricolage-grotesque", sans-serif;
+  --font-oso: "oso-sans", sans-serif;
+
+  /*************** font-weight ***************/
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/*************** reset ***************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*************** body ***************/
+
+body {
+  background-color: var(--bg);
+}
+
+/*************** fonts ***************/
+
+/*************** h ***************/
+
+h1 {
+  /* X */
+  font-family: var(--font-montserrat);
+  font-size: 50px;
+  font-style: normal;
+  font-weight: var(--font-weight-bold);
+  line-height: normal;
+  letter-spacing: 1px;
+
+  color: var(--text-copy);
+}
+
+h2 {
+  /* X */
+  font-family: var(--font-montserrat);
+  font-size: 36px;
+  font-style: normal;
+  font-weight: var(--font-weight-bold);
+  line-height: normal;
+  letter-spacing: 0.8px;
+
+  color: var(--text-copy);
+}
+
+/*************** p ***************/
+
+p {
+  /* X */
+  font-family: var(--font-oso);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: var(--font-weight-light);
+  line-height: 135%;
+  letter-spacing: 0.18px;
+
+  color: var(--text-copy);
+}
+
+p.subheader {
+  /* X */
+  font-size: 24px;
+  font-weight: var(--font-weight-regular);
+  line-height: 115%;
+  letter-spacing: 0.48px;
+}
+
+p.footer {
+  /* X */
+  line-height: 180%;
+
+  color: var(--footer-text);
+}
+
+p.info {
+  /* X */
+  font-family: var(--font-oso);
+  font-size: 20px;
+  font-weight: var(--font-weight-regular);
+  line-height: 180%;
+  letter-spacing: 0.4px;
+}
+
+p.ol-navn {
+  /* X */
+  font-family: var(--font-montserrat);
+  font-size: 32px;
+  font-weight: var(--font-weight-medium);
+  line-height: normal;
+  letter-spacing: 0.64px;
+}
+
+p.ol-beskrivelse {
+  /* X */
+  font-size: 24px;
+  line-height: 180%;
+  letter-spacing: 0.24px;
+}
+
+/*************** btn ***************/
+
+a.header {
+  /* X */
+  font-family: var(--font-montserrat);
+  font-size: 20px;
+  font-weight: var(--font-weight-semibold);
+  line-height: normal;
+  letter-spacing: 1px;
+
+  color: var(--header-text);
+  text-shadow: 2px 0 2px #82290c;
+}
+
+button,
+a.btn {
+  /* X */
+  font-family: var(--font-oso);
+  font-size: 18px;
+  font-style: normal;
+  font-weight: var(--font-weight-semibold);
+  line-height: normal;
+  letter-spacing: 0.18px;
+  text-decoration: none;
+  cursor: pointer;
+
+  color: var(--btn-text);
+}
