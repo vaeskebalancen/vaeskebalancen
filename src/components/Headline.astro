@@ -5,56 +5,50 @@ const { headline, text } = Astro.props;
 ---
 
 <div>
-
-    <div class="text-wave"> 
-        
-        <div class="text">
-            <h1>{headline}</h1>
-             <p class="subheader">{text}</p>
-        </div>
-
-        <img class="wave" src="/assets/wave-orange.svg" alt="Illustration af en bølge">
-
+  <div class="text-wave">
+    <div class="text">
+      <h1>{headline}</h1>
+      <p class="subheader">{text}</p>
     </div>
 
+    <img
+      class="wave"
+      src="/public/assets/illustrationer/wave-orange.svg"
+      alt="Illustration af en bølge"
+    />
+  </div>
 </div>
 
 <style>
+  .text {
+    margin-inline: var(--margin-inline-small);
+    margin-block: 20px 40px;
+  }
 
-    
-    .text{
-        margin-inline: var(--margin-inline-small);
-        margin-block: 20px 40px;
+  .subheader {
+    margin-top: 10px;
+    max-width: 55ch;
+  }
+
+  .wave {
+    width: 80%;
+  }
+
+  @media (min-width: 1000px) {
+    .text {
+      margin-inline: var(--margin-inline-large);
     }
 
-    .subheader{
-        margin-top: 10px;
-        max-width: 55ch;
+    .subheader {
+      margin-block: 20px 80px;
     }
 
-    .wave{
-        width: 80%;
+    .wave {
+      width: 100%;
     }
 
-    @media(min-width:1000px){
-
-        .text{
-            margin-inline: var(--margin-inline-large); 
-        }
-
-        .subheader{
-            margin-block: 20px 80px;
-        }
-
-        .wave{
-            width: 100%;
-        }
-
-        .text-wave{
-           width: 60vw;
-        }
-
+    .text-wave {
+      width: 60vw;
     }
-
-
+  }
 </style>
