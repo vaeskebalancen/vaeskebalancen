@@ -4,7 +4,7 @@ import "../style/global.css";
 
 <footer>
 
-    <img src="/assets/wave.svg" alt="Billede af en bølge">
+    <img class="wave" src="/assets/wave.svg" alt="Billede af en bølge">
 
     <div class="flex"> 
 
@@ -47,6 +47,9 @@ import "../style/global.css";
 
 <style>
 
+    footer{
+        margin-top: 170px;
+    }
     .flex{
         display: flex;
         flex-direction: column;
@@ -55,6 +58,10 @@ import "../style/global.css";
         margin-inline: var(--margin-lille)
     }
 
+    .wave{
+        width: 100%;
+    }
+    
     .watermark{
         width: 100%;
         margin-top: var(--margin-stor);
