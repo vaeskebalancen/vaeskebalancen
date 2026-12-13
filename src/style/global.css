@@ -43,6 +43,12 @@
  --margin-stor: 80px;
  --margin-lille: 40px;
 
+/*************** hero-section ***************/
+
+--hero-width: 100%;
+--hero-height: ?;
+--hero-frontpage-height: ?;
+
 }
 
 /*************** reset ***************/
