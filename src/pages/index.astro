@@ -1,10 +1,23 @@
 ---
 import Layout from "../layout/Layout.astro";
 
-import Button from "../components/Button.astro";
 import SortButton from "../components/olkort/SortButton.astro";
+import Text from "../components/events/Text.astro";
+import TextAndButton from "../components/forside/TextAndButton.astro";
 ---
 
 <Layout title="Forside">
-  <div></div>
+  <Text
+    headline="Væskequiz med Quizmaster Kristoffer"
+    text="Ta’ dem du godt kan lide med under armen og kom til væskequiz. Det er gratis, kræver ingen tilmelding og sker hver onsdag fra 20.00 til 22.00.
+Kom gerne i god tid, så I kan få jer en god plads inden løjerlighederne starter. Og brug for en fordel? Tjek vores Instagram ca. et døgn inden, hvor ugens kategorier offentliggøres, så har du mulighed for at læse lidt op på sagerne. Vi ses!"
+  />
+
+  <TextAndButton
+    headline="Sjov og samvær på
+Væskebalancen"
+    text="Her på Væskebalancen går vi vanvittigt meget op i godt fællesskab, så tjek her hvornår vi afholder væskequiz eller fællessang næste gang - og hvis ikke det kunne friste, så har vi altid en væskekryds eller et brætspil, du i stedet kan kaste dig over!"
+    link="/events"
+    btntext="SE MERE"
+  />
 </Layout>
