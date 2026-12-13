@@ -37,6 +37,12 @@
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
+
+ /*************** margins ***************/
+
+ --margin-stor: 80px;
+ --margin-lille: 40px;
+
 }
 
 /*************** reset ***************/
@@ -106,7 +112,7 @@ p.subheader {
 p.footer {
   /* X */
   line-height: 180%;
-
+  font-size: 14px;
   color: var(--footer-text);
 }
 
@@ -188,4 +194,45 @@ a.btn.active {
   cursor: pointer;
 
   color: var(--btn-text);
+}
+
+
+@media(min 1000px){
+
+  h1 {
+  /* X */
+  font-size: 50px;
+}
+
+h2 {
+  /* X */
+  font-size: 36px;
+}
+
+p {
+  /* X */
+  font-size: 18px;
+}
+
+p.subheader {
+  /* X */
+  font-size: 24px;
+}
+
+p.info {
+  /* X */
+  font-size: 20px;
+}
+
+p.ol-navn {
+  /* X */
+  font-size: 32px;
+}
+
+p.ol-beskrivelse {
+  /* X */
+  font-size: 24px;
+}
+
+
 }

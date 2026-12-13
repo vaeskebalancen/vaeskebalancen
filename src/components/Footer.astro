@@ -1,0 +1,84 @@
+---
+import "../style/global.css";
+---
+
+<footer>
+
+    <img src="/assets/wave.svg" alt="Billede af en bølge">
+
+    <div class="flex"> 
+
+    <div class="text-box"> 
+        <p class="footer"><b>FØLG OS HER</b></p>
+
+        <div > 
+        <a href="https://www.instagram.com/vaeskebalancenblaagaardsgade?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==">
+        <img class="icons" src="/assets/instagram.svg" alt="Instagram ikon">
+        </a>
+
+        <a href="https://www.facebook.com/vaeskebalancenblaagaardsgade">
+        <img class="icons" src="/assets/facebook.svg" alt="Facebook ikon">
+        </a>
+        </div>
+
+    </div>
+
+    <div class="text-box"> 
+    <p class="footer"><b>ÅBNINGSTIDER</b></p>
+    <p class="footer">Mandag-orsdag: 14:00-00:00 <br> Fredag-lørdag: 13:00-02:00 <br> Søndag: 14:00-21:00</p>
+    </div>
+
+    <div class="text-box">
+        <p class="footer"><b>INFORMATION</b></p>
+        <p class="footer">Adresse: Blågårdsgade 21, 2200 København N <br> Mail: blaagaardsgade@vaeskebalancen.dk</p>
+        <p class="footer agelimit">Aldersgrænse: 18+ <br> Adgangsforhold: Smal hoveddør med trin</p>
+    </div>
+
+    </div>
+
+    <div >
+        <img class="watermark" src="/assets/watermark.svg" alt="Vandmærke hvori der står VÆSKEBALANCEN">
+    </div>
+
+    
+
+
+</footer>
+
+<style>
+
+    .flex{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        margin-top: 50px;
+        margin-inline: var(--margin-lille)
+    }
+
+    .watermark{
+        width: 100%;
+        margin-top: var(--margin-stor);
+    }
+
+    .icons{
+        width: 25px;
+        margin: 10px 10px 10px 0px;
+    }
+
+    .agelimit{
+        margin-top: 15px;
+    }
+
+    @media (min-width: 1000px){
+
+    .flex{
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-inline: var(--margin-stor)
+    }
+
+    }
+
+
+</style>
