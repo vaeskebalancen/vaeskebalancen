@@ -83,7 +83,7 @@ h1 {
 h2 {
   /* X */
   font-family: var(--font-montserrat);
-  font-size: 36px;
+  font-size: 1.5rem;
   font-style: normal;
   font-weight: var(--font-weight-bold);
   line-height: normal;
@@ -102,13 +102,14 @@ p {
   font-weight: var(--font-weight-light);
   line-height: 135%;
   letter-spacing: 0.18px;
+  text-wrap: pretty;
 
   color: var(--text-copy);
 }
 
 p.subheader {
   /* X */
-  font-size: 24px;
+  font-size: 1.5rem;
   line-height: 115%;
   letter-spacing: 0.48px;
 }
@@ -116,7 +117,7 @@ p.subheader {
 p.footer {
   /* X */
   line-height: 180%;
-  font-size: 14px;
+  font-size: 0.875rem;
   color: var(--footer-text);
 }
 
@@ -189,27 +190,27 @@ a.btn {
 @media (min-width: 1000px) {
   h1 {
     /* X */
-    font-size: 50px;
+    font-size: 3.125rem;
   }
 
   h2 {
     /* X */
-    font-size: 36px;
+    font-size: 2.25rem;
   }
 
   p {
     /* X */
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 
   p.subheader {
     /* X */
-    font-size: 24px;
+    font-size: 1.5rem;
   }
 
   p.info {
     /* X */
-    font-size: 20px;
+    font-size: 1.25rem;
   }
 
   p.ol-navn {
