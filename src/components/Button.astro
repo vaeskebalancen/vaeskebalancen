@@ -1,0 +1,33 @@
+---
+import "../style/global.css";
+
+const { link, text } = Astro.props;
+---
+
+<a class="btn" href={link}>
+  {text}
+</a>
+
+<style>
+  .btn {
+    display: flex;
+    width: 148px;
+    padding: 10px 35px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 3px;
+    border: var(--btn-border);
+    background: var(--btn-bg);
+    box-shadow: var(--btn-shadow);
+  }
+
+  .btn:hover {
+    box-shadow: var(--btn-hover-shadow);
+  }
+
+  .btn.active {
+    background-color: var(--btn-activ-bg);
+  }
+</style>

@@ -1,0 +1,31 @@
+---
+import "/src/style/global.css";
+
+const { text } = Astro.props;
+---
+
+<button>{text}</button>
+
+<style>
+  button {
+    display: flex;
+    width: 148px;
+    padding: 10px 35px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 3px;
+    border: var(--btn-border);
+    background: var(--btn-bg);
+    box-shadow: var(--btn-shadow);
+  }
+
+  button:hover {
+    box-shadow: var(--btn-hover-shadow);
+  }
+
+  button.active {
+    background-color: var(--btn-activ-bg);
+  }
+</style>

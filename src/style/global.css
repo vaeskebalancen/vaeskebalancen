@@ -175,17 +175,3 @@ a.btn {
 
   color: var(--btn-text);
 }
-
-button.active,
-a.btn.active {
-  font-family: var(--font-oso);
-  font-size: 18px;
-  font-style: normal;
-  font-weight: var(--font-weight-semibold);
-  line-height: normal;
-  letter-spacing: 0.18px;
-  text-decoration: none;
-  cursor: pointer;
-
-  color: var(--btn-text);
-}
