@@ -9,8 +9,8 @@ const { text } = Astro.props;
 <style>
   button {
     display: flex;
-    width: 148px;
-    padding: 10px 35px;
+    width: 112px;
+    padding-block: 7px;
     justify-content: center;
     align-items: center;
     gap: 10px;
@@ -27,5 +27,12 @@ const { text } = Astro.props;
 
   button.active {
     background-color: var(--btn-activ-bg);
+  }
+
+  @media (min-width: 1000px) {
+    button {
+      width: 148px;
+      padding-block: 10px;
+    }
   }
 </style>

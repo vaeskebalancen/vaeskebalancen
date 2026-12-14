@@ -3,6 +3,7 @@ import Layout from "../layout/Layout.astro";
 import "../style/global.css";
 
 import Headline from "../components/Headline.astro";
+import SortButton from "../components/olkort/SortButton.astro";
 import MenuItem from "../components/olkort/MenuItem.astro";
 ---
 
@@ -14,128 +15,148 @@ import MenuItem from "../components/olkort/MenuItem.astro";
     
     Ta’ et kig i ølkortet herunder, og har du svært ved at vælge? Så spørg vores bartendere til råds, de står altid klar til at hjælpe dig med at vælge den helt rette øl.`}
   />
-  <div class="menu">
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-    <MenuItem
-      nr="1"
-      name="Aktien Original 1857"
-      description="Beskrivelse"
-      price="79kr"
-    />
-  </div>
+  <section class="menu-section">
+    <div>
+      <h2>Væskebalancens ølkort</h2>
+      <p>
+        Orienter dig herunder i de mange spændende øl og sortér efter den
+        øltype, du bedst kan lide
+      </p>
+    </div>
+    <div class="sorting">
+      <div class="all-filter">
+        <SortButton text="ALL" />
+      </div>
+      <SortButton text="IPA" />
+      <SortButton text="HVEDE" />
+      <SortButton text="SOUR" />
+      <SortButton text="LAGER" />
+      <SortButton text="STOUT" />
+      <SortButton text="PORTER" />
+    </div>
+    <div class="menu">
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+      <MenuItem
+        nr="1"
+        name="Aktien Original 1857"
+        description="Beskrivelse"
+        price="79kr"
+      />
+    </div>
+  </section>
 </Layout>
 
 <style>
@@ -144,13 +165,51 @@ import MenuItem from "../components/olkort/MenuItem.astro";
     flex-direction: column;
     justify-self: center;
     width: stretch;
-    margin-inline: var(--margin-inline-small);
     row-gap: 30px;
   }
 
+  .sorting {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-block: 50px 30px;
+  }
+
+  .all-filter {
+    flex: 0 0 100%;
+  }
+
+  .menu-section {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-box);
+    margin-inline: var(--margin-inline-small);
+    padding: 30px;
+  }
+
   @media (min-width: 1000px) {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto;
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+      justify-items: center;
+    }
+
+    .sorting {
+      justify-content: space-between;
+      flex-wrap: nowrap;
+      gap: 0;
+      margin-block: 50px 100px;
+    }
+
+    .all-filter {
+      flex: 0 0 auto;
+    }
+
+    .menu-section {
+      margin-inline: var(--margin-inline-large);
+      padding: 95px 85px;
+    }
   }
 </style>
