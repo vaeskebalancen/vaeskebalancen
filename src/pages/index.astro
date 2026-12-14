@@ -6,9 +6,9 @@ import Headline from "../components/Headline.astro";
 import TextAndButton from "../components/forside/TextAndButton.astro";
 
 import { Image } from "astro:assets";
-import billede2 from "/src/img/forside2.2.jpg";
-import billede3 from "/src/img/forside3.jpg";
-import billede4 from "/src/img/forside4.jpg";
+import billede2 from "/src/img/forside-2.0.jpg";
+import billede3 from "/src/img/forside-3.jpg";
+import billede4 from "/src/img/forside-4.jpg";
 ---
 
 <Layout title="Forside">
@@ -67,8 +67,8 @@ import billede4 from "/src/img/forside4.jpg";
 
     .event-teaser {
       display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      grid-template-rows: auto 1fr;
+      grid-template-columns: 1fr 1.3fr;
+      grid-template-rows: 1.5fr 1fr;
       margin-inline: var(--margin-inline-large);
       justify-content: center;
       gap: 10px;
@@ -95,7 +95,6 @@ import billede4 from "/src/img/forside4.jpg";
       height: 100%;
       width: 100%;
       object-fit: cover;
-      aspect-ratio: 1/1;
     }
   }
 </style>
