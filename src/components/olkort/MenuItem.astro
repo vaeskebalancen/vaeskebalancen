@@ -39,19 +39,20 @@ const { link, nr, name, description, price } = Astro.props;
   }
 
   .nr {
-    width: 50px;
+    width: 20px;
   }
 
   .item {
     display: flex;
-    width: 494px;
+    /* width: 430px; */
     align-items: center;
+    width: stretch;
     gap: 30px;
   }
 
   a {
     display: flex;
-    width: fit-content;
+    width: stretch;
     cursor: pointer;
   }
 
@@ -70,5 +71,18 @@ const { link, nr, name, description, price } = Astro.props;
 
   a:hover .ol-beskrivelse span {
     transform: translateX(10px);
+  }
+
+  @media (min-width: 1000px) {
+    .nr {
+      width: 50px;
+    }
+
+    .item {
+      display: flex;
+      width: 494px;
+      align-items: center;
+      gap: 30px;
+    }
   }
 </style>

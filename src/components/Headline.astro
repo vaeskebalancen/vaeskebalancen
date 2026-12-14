@@ -28,6 +28,8 @@ const { headline, text } = Astro.props;
   .subheader {
     margin-top: 10px;
     max-width: 55ch;
+    /* Linjeskift i koden bevarer linjeskift i det renderede tekst */
+    white-space: pre-line;
   }
 
   .wave {
