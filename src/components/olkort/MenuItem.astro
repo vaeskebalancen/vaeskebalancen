@@ -1,0 +1,74 @@
+---
+import "/src/style/global.css";
+
+const { link, nr, name, description, price } = Astro.props;
+---
+
+<a href={link}>
+  <div class="item">
+    <p class="ol-navn nr">{nr}</p>
+    <div class="info">
+      <p class="ol-navn">{name}</p>
+      <div class="ol-beskrivelse">
+        <p>
+          {description} <span> ➛</span>
+        </p>
+        <p>{price}</p>
+      </div>
+    </div>
+  </div>
+</a>
+
+<style>
+  .ol-beskrivelse {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    border-bottom: 1px dotted var(--text-copy);
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5px;
+    /* elementet må vokse og tage sin del af den ledige plads. */
+    flex-grow: 1;
+  }
+
+  .nr {
+    width: 50px;
+  }
+
+  .item {
+    display: flex;
+    width: 494px;
+    align-items: center;
+    gap: 30px;
+  }
+
+  a {
+    display: flex;
+    width: fit-content;
+    cursor: pointer;
+  }
+
+  a:hover .ol-navn,
+  a:hover .ol-beskrivelse p {
+    color: var(--text-copy-hover);
+  }
+
+  a:hover .ol-beskrivelse {
+    border-bottom: 1px dotted var(--text-copy-hover);
+  }
+
+  a span {
+    display: inline-block;
+  }
+
+  a:hover .ol-beskrivelse span {
+    transform: translateX(10px);
+  }
+</style>

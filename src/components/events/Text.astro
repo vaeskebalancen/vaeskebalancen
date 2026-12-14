@@ -13,9 +13,7 @@ const { headline, text } = Astro.props;
 
 <style>
   .box {
-    margin-inline: var(--margin-inline-small);
     padding: 40px;
-
     background-color: var(--bg-box);
   }
 
@@ -23,12 +21,10 @@ const { headline, text } = Astro.props;
     display: flex;
     flex-direction: column;
     gap: 20px;
-    align-self: stretch;
   }
 
   @media (min-width: 1000px) {
     .box {
-      margin-inline: var(--margin-inline-large);
       padding: 80px;
     }
   }
