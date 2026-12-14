@@ -1,3 +1,39 @@
 ---
-import "../style/global.css";
+import "/src/style/global.css";
+import Text from "./Text.astro";
+
+import { Image } from "astro:assets";
+import billedesang from "/src/img/billedesang.jpg";
 ---
+
+<div class="sang">
+  <Image src={billedesang} alt="nærvær" />
+  <Text
+    headline="Fællessang med Leo"
+    text="I Januar 2027 indfører vi fællessang den sidste torsdag i måneden. Sang er balsam for sjælen, og her på Væskebalancen vil vi gerne bidrage til selvomsorgen. Ta’ dine favoritter med under armen, smør stemmebåndene og nyd et par timer sammen med os i musikkens tegn. Vi ses!"
+  />
+</div>
+
+<style>
+  .sang {
+    width: 85vw;
+    justify-content: center;
+    margin: 2rem;
+  }
+  img {
+    width: 85vw;
+    height: auto;
+  }
+  @media (min-width: 1000px) {
+    img {
+      width: 648px;
+    }
+    .sang {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      justify-self: center;
+      margin: 0rem;
+    }
+  }
+</style>

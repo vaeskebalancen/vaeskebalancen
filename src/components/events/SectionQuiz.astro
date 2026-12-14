@@ -1,9 +1,42 @@
 ---
 import "/src/style/global.css";
-import Text from "../events/Text.astro";
+import Text from "./Text.astro";
 
 import { Image } from "astro:assets";
-import billede2 from "/src/img/forside2.2.jpg";
+import billedequiz from "/src/img/quizmaster.jpg";
 ---
 
-<Image src={billede2} alt="billede" />
+<div class="quiz">
+  <Image src={billedequiz} alt="quizmaster" />
+  <Text
+    headline="Væskequiz med Quizmaster Kristoffer"
+    text="Ta’ dem du godt kan lide med under armen og kom til væskequiz. Det er gratis, kræver ingen tilmelding og sker hver onsdag fra 20.00 til 22.00.
+Kom gerne i god tid, så I kan få jer en god plads inden løjerlighederne starter. Og brug for en fordel? Tjek vores Instagram ca. et døgn inden, hvor ugens kategorier offentliggøres, så har du mulighed for at læse lidt op på sagerne. Vi ses!"
+  />
+</div>
+
+<style>
+  .quiz {
+    width: 85vw;
+    justify-content: center;
+    margin: 2rem;
+  }
+
+  img {
+    width: 85vw;
+    height: auto;
+  }
+  @media (min-width: 1000px) {
+    img {
+      width: 648px;
+      order: 1;
+    }
+    .quiz {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      justify-self: center;
+      margin: 0rem;
+    }
+  }
+</style>
