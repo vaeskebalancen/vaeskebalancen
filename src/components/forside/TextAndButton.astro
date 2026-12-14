@@ -17,9 +17,8 @@ const { headline, text, link, btntext } = Astro.props;
   .box {
     display: flex;
     flex-direction: column;
-    padding: 80px;
+    padding: 40px;
     gap: 30px;
-
     background-color: var(--bg-box);
   }
 
@@ -28,5 +27,11 @@ const { headline, text, link, btntext } = Astro.props;
     flex-direction: column;
     gap: 20px;
     align-self: stretch;
+  }
+
+  @media (min-width: 1000px) {
+    .box {
+      padding: 80px;
+    }
   }
 </style>
