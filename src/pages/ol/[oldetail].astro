@@ -1,0 +1,120 @@
+---
+import "/src/style/global.css";
+
+import { Image } from "astro:assets";
+
+import Layout from "../../layout/Layout.astro";
+
+export async function getStaticPaths() {
+  const apiUrl = "https://vxsggontoyqxgsbmtziq.supabase.co/rest/v1/";
+  const beerTableName = "Beers";
+
+  const key = "sb_publishable_JxpvsEipDaYDCWgg0jEiPw_mbcQzSkA";
+
+  const options = {
+    headers: {
+      apikey: key,
+    },
+  };
+
+  const beersResponse = await fetch(apiUrl + beerTableName, options);
+
+  const beersData = await beersResponse.json();
+
+  return beersData.map((beer) => {
+    return {
+      params: { oldetail: beer.name },
+      props: { beer },
+    };
+  });
+}
+
+const { beer } = Astro.props;
+---
+
+<Layout title={beer.name}>
+  <section>
+    <div class="info">
+      <h1>{beer.name}</h1>
+
+      <p class="subheader">{beer.type}</p>
+
+      <img class="wave" src="/assets/illustrations/wave-orange.svg" />
+
+      <p>{beer.long_description}</p>
+
+      <p>
+        <b>Ingredienser: </b>
+        {beer.ingrediens}
+      </p>
+
+      <p>
+        <b>Land: </b>
+        {beer.country}
+      </p>
+    </div>
+
+    <!-- Vi bruger copilot til at finde frem til at vi skal skrive en bredde og højde på billedet for at undgå at den melder fejl -->
+    <Image
+      src={beer.image}
+      alt={beer.description}
+      width="398px"
+      height="531px"
+    />
+  </section>
+</Layout>
+
+<style>
+  .info {
+    background-color: var(--bg-box);
+    padding: 40px;
+    margin-bottom: 20px;
+  }
+
+  section {
+    width: 85vw;
+    justify-self: center;
+    margin-block: 50px;
+  }
+
+  img {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .wave {
+    margin-block: 25px;
+  }
+
+  p {
+    margin-bottom: 20px;
+  }
+
+  p.subheader {
+    margin-block: 0;
+  }
+
+  @media (min-width: 1000px) {
+    h1 {
+      font-size: 2.5rem;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 20px;
+    }
+
+    img {
+      height: stretch;
+    }
+
+    .info {
+      margin-bottom: 0;
+    }
+
+    .wave {
+      width: 70%;
+    }
+  }
+</style>

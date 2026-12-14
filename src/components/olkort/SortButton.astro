@@ -1,10 +1,12 @@
 ---
 import "/src/style/global.css";
 
-const { text } = Astro.props;
+const { datafilter, text } = Astro.props;
 ---
 
-<button>{text}</button>
+<button class="sort-btn" data-filter={datafilter}>
+  {text}
+</button>
 
 <style>
   button {
