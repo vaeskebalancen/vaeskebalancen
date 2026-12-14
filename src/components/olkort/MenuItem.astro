@@ -52,6 +52,7 @@ const { link, nr, name, description, price } = Astro.props;
 
   a {
     display: flex;
+    justify-content: center;
     width: stretch;
     cursor: pointer;
   }
@@ -80,9 +81,13 @@ const { link, nr, name, description, price } = Astro.props;
 
     .item {
       display: flex;
-      width: 494px;
+      width: stretch;
       align-items: center;
       gap: 30px;
+    }
+
+    a {
+      width: 75%;
     }
   }
 </style>
