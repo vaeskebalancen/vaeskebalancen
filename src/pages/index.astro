@@ -1,10 +1,101 @@
 ---
-import Layout from "../layout/Layout.astro";
 import "../style/global.css";
 
+import Layout from "../layout/Layout.astro";
 import Headline from "../components/Headline.astro";
+import TextAndButton from "../components/forside/TextAndButton.astro";
+
+import { Image } from "astro:assets";
+import billede2 from "/src/img/forside2.2.jpg";
+import billede3 from "/src/img/forside3.jpg";
+import billede4 from "/src/img/forside4.jpg";
 ---
 
 <Layout title="Forside">
   <Headline />
+
+  <div class="event-teaser">
+    <div class="img1">
+      <Image class="test" src={billede2} alt="billede af to mennesker" />
+    </div>
+    <div class="text">
+      <TextAndButton
+        class="test"
+        headline="Sjov og samvær på Væskebalancen"
+        text="Her på Væskebalancen går vi vanvittigt meget op i godt fællesskab, så tjek her hvornår vi afholder væskequiz eller fællessang næste gang - og hvis ikke det kunne friste, så har vi altid en væskekryds eller et brætspil, du i stedet kan kaste dig over!"
+        btntext="Se mere"
+      />
+    </div>
+
+    <div class="desk-billeder">
+      <div>
+        <Image class="img2" src={billede3} alt="billede af væskekryds" />
+      </div>
+
+      <div>
+        <Image class="img3" src={billede4} alt="billede af to øl" />
+      </div>
+    </div>
+  </div>
 </Layout>
+
+<style>
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .event-teaser {
+    width: var(--width-mobile);
+    justify-self: center;
+    height: fit-content;
+    margin-block: 40px 20px;
+  }
+
+  .desk-billeder {
+    display: none;
+  }
+
+  @media (min-width: 1100px) {
+    .desk-billeder {
+      display: block;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .event-teaser {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      grid-template-rows: auto 1fr;
+      margin-inline: var(--margin-inline-large);
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .img1 {
+      grid-column: 1/2;
+      grid-row: 1/3;
+    }
+
+    .text {
+      grid-column: 2/3;
+      grid-row: 1/2;
+      width: 100%;
+    }
+
+    .desk-billeder {
+      grid-column: 2/3;
+      grid-row: 2/3;
+    }
+
+    .img2,
+    .img3 {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+    }
+  }
+</style>
