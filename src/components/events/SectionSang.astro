@@ -3,7 +3,7 @@ import "/src/style/global.css";
 import Text from "./Text.astro";
 
 import { Image } from "astro:assets";
-import billedesang from "/src/img/billedesang.jpg";
+import billedesang from "/src/img/events-7.jpg";
 ---
 
 <div class="sang">
@@ -15,15 +15,17 @@ import billedesang from "/src/img/billedesang.jpg";
 </div>
 
 <style>
+  img {
+    width: 85vw;
+    height: auto;
+    object-fit: cover;
+  }
   .sang {
     width: 85vw;
     justify-content: center;
     margin: 2rem;
   }
-  img {
-    width: 85vw;
-    height: auto;
-  }
+
   @media (min-width: 1000px) {
     img {
       width: 648px;

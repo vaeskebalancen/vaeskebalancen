@@ -4,22 +4,25 @@ import "../style/global.css";
 
 import SectionQuiz from "../components/events/SectionQuiz.astro";
 import SectionSang from "../components/events/SectionSang.astro";
+import SectionSpil from "../components/events/SectionSpil.astro";
+
 import Headline from "../components/Headline.astro";
+import { Image } from "astro:assets";
+import kryds from "/src/img/events-8.jpg";
+import spil from "/src/img/events-9.jpg";
 ---
 
 <Layout title="Sjov & Samvær">
   <Headline />
-  <div class="section-event">
+  <div class="section-events">
     <SectionQuiz />
     <SectionSang />
-  </div>
-  <div>
-    <h2>Snup en væskekryds over en øl eller slå din ven i Backgammon</h2>
+    <SectionSpil />
   </div>
 </Layout>
 
 <style>
-  .section-event {
+  .section-events {
     display: flex;
     flex-direction: column;
     gap: 16px;

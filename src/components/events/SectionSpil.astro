@@ -1,3 +1,60 @@
 ---
 import "/src/style/global.css";
+
+import { Image } from "astro:assets";
+import kryds from "/src/img/events-8.jpg";
+import spil from "/src/img/events-9.jpg";
 ---
+
+<section class="section-spil">
+  <h2>Snup en væskekryds over en øl eller slå din ven i Backgammon</h2>
+  <div class="kryds">
+    <h2>Væskekryds</h2>
+    <p>
+      Hver uge er der en sprit ny væskekryds klar til dig og hver uge har du
+      mulighed for at være med i lodtrækningen om at vinde en stor øl - whaaat,
+      du skal bare huske at aflevere krydsen i boksen ved baren. Følg med på
+      vores Instagram hver mandag, hvor vi trækker vinderen og præsenterer ugens
+      nye væskekryds!
+    </p>
+    <Image src={kryds} alt="krydsord" />
+  </div>
+  <div class="spil">
+    <h2>Brætspil</h2>
+    <p>
+      Vi har en hel skuffe fyldt med et fantastisk udvalg af brætspil. Du må
+      låne alle de spil, du orker, så længe det er ét ad gangen. Scan blot
+      QR-koden i baren, find det perfekte spil til selskabet, og spørg pænt din
+      bartenderen om de kan finde det til dig! Det koster ikke noget, så længe
+      du lover at passe godt på det.
+    </p>
+    <Image src={spil} alt="spil" />
+  </div>
+</section>
+
+<style>
+  img {
+    width: 85vw;
+    height: auto;
+    object-fit: cover;
+  }
+  .section-spil {
+    width: 85vw;
+    justify-content: center;
+    margin: 2rem;
+    background-color: var(--bg);
+  }
+
+  @media (min-width: 1000px) {
+    img {
+      width: 648px;
+    }
+    .section-spil {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      justify-self: center;
+      margin: 0rem;
+    }
+  }
+</style>

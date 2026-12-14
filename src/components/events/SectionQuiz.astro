@@ -3,7 +3,7 @@ import "/src/style/global.css";
 import Text from "./Text.astro";
 
 import { Image } from "astro:assets";
-import billedequiz from "/src/img/quizmaster.jpg";
+import billedequiz from "/src/img/events-6.jpg";
 ---
 
 <div class="quiz">
@@ -16,16 +16,17 @@ Kom gerne i god tid, så I kan få jer en god plads inden løjerlighederne start
 </div>
 
 <style>
+  img {
+    width: 85vw;
+    height: auto;
+    object-fit: cover;
+  }
   .quiz {
     width: 85vw;
     justify-content: center;
     margin: 2rem;
   }
 
-  img {
-    width: 85vw;
-    height: auto;
-  }
   @media (min-width: 1000px) {
     img {
       width: 648px;
