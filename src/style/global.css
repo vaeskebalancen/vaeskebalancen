@@ -43,6 +43,8 @@
   --margin-inline-large: 80px;
   --margin-inline-small: 40px;
 
+  --width-mobile: 85vw;
+
   /*************** hero-section ***************/
 
   --hero-width: 100%;
