@@ -1,5 +1,7 @@
 ---
 import "../style/global.css";
+
+const {} = Astro.props;
 ---
 
 <header>
@@ -9,13 +11,19 @@ import "../style/global.css";
   <nav>
     <ul class="menu">
       <li>
-        <a href="/olkort">ØLKORT</a>
+        <a class={} href="/olkort">
+          ØLKORT
+        </a>
       </li>
       <li>
-        <a href="/events">SJOV & SAMVÆR</a>
+        <a class={} href="/events">
+          SJOV & SAMVÆR
+        </a>
       </li>
       <li>
-        <a href="/omos">OM OS</a>
+        <a class={} href="/omos">
+          OM OS
+        </a>
       </li>
     </ul>
     <button class="burger" aria-label="menu">

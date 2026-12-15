@@ -2,14 +2,32 @@
 import Layout from "../layout/Layout.astro";
 import "../style/global.css";
 
+import Headline from "../components/Headline.astro";
+
 import SectionQuiz from "../components/events/SectionQuiz.astro";
 import SectionSpil from "../components/events/SectionSpil.astro";
 import SectionSang from "../components/events/SectionSang.astro";
 
-import Headline from "../components/Headline.astro";
+import { Image } from "astro:assets";
+import billede1 from "/src/img/events-1.jpg";
+import billede2 from "/src/img/events-2.jpg";
+import billede3 from "/src/img/events-3.jpg";
+import billede4 from "/src/img/events-4.jpg";
+import billede5 from "/src/img/events-5.jpg";
 ---
 
 <Layout title="Sjov & Samvær">
+  <section class="hero">
+    <Image src={billede1} alt="billede af en gruppe mennesker på bar" />
+    <Image
+      src={billede2}
+      alt="billede af en tavle hvor der står quiz hver onsdag"
+    />
+    <Image src={billede3} alt="billede af en øl" />
+    <Image src={billede4} alt="billede af en øl" />
+    <Image src={billede5} alt="billede af et krydsord" />
+  </section>
+
   <Headline
     headline="Sjov og samvær på Væskebalancen"
     text={`Her er der sjov og godt samvær for enhver smag! Væskebalancen har alt fra væskequiz, fællessang, brætspil og væskekryds - OG meget snart koncert i den hemmelige bajerbunker. Her går vi aldrig på kompromis med hyggen, læs meget mere om det herunder eller kom selv ned og mærk det.`}
@@ -23,9 +41,49 @@ import Headline from "../components/Headline.astro";
 </Layout>
 
 <style>
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 40vh;
+    margin-bottom: 40px;
+  }
+
+  .hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    align-self: stretch;
+    object-position: center;
+  }
+
+  .hero img:first-child {
+    object-position: center top;
+  }
+
+  .hero img:nth-child(n + 2) {
+    display: none;
+  }
+
   .section-events {
     display: flex;
     flex-direction: column;
     gap: 20px;
+  }
+
+  @media (min-width: 1100px) {
+    .hero {
+      grid-template-columns: 2.75fr 1fr 1fr;
+      grid-template-rows: repeat(2, 37.5vh);
+      height: auto;
+      gap: 6px;
+    }
+
+    .hero img:first-child {
+      grid-row: span 2;
+    }
+
+    .hero img:nth-child(n + 2) {
+      display: block;
+    }
   }
 </style>
