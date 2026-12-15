@@ -71,7 +71,6 @@ body {
 /*************** h ***************/
 
 h1 {
-  /* X */
   font-family: var(--font-montserrat);
   font-size: 1.75rem;
   font-style: normal;
@@ -83,7 +82,6 @@ h1 {
 }
 
 h2 {
-  /* X */
   font-family: var(--font-montserrat);
   font-size: 1.5rem;
   font-style: normal;
@@ -97,7 +95,6 @@ h2 {
 /*************** p ***************/
 
 p {
-  /* X */
   font-family: var(--font-oso);
   font-size: 18px;
   font-style: normal;
@@ -110,30 +107,35 @@ p {
 }
 
 p.subheader {
-  /* X */
   font-size: 1.5rem;
   line-height: 115%;
   letter-spacing: 0.48px;
 }
 
 p.footer {
-  /* X */
   line-height: 180%;
   font-size: 0.875rem;
   color: var(--footer-text);
 }
 
-p.info {
-  /* X */
+.info-box p {
   font-family: var(--font-oso);
-  font-size: 20px;
-  font-weight: var(--font-weight-regular);
+  font-size: 1rem;
   line-height: 180%;
   letter-spacing: 0.4px;
 }
 
+.adresse :first-child {
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-medium);
+}
+
+.abning :first-child {
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-medium);
+}
+
 p.ol-navn {
-  /* X */
   font-family: var(--font-montserrat);
   font-size: 1.5rem;
   font-weight: var(--font-weight-medium);
@@ -142,7 +144,6 @@ p.ol-navn {
 }
 
 .ol-beskrivelse p {
-  /* X */
   font-size: 1rem;
   line-height: 180%;
   letter-spacing: 0.24px;
@@ -151,7 +152,6 @@ p.ol-navn {
 /*************** btn ***************/
 
 header nav a {
-  /* X */
   font-family: var(--font-montserrat);
   font-size: 20px;
   font-weight: var(--font-weight-medium);
@@ -176,7 +176,6 @@ header nav a.active {
 
 button,
 a.btn {
-  /* X */
   font-family: var(--font-oso);
   font-size: 1rem;
   font-style: normal;
@@ -191,37 +190,38 @@ a.btn {
 
 @media (min-width: 1000px) {
   h1 {
-    /* X */
     font-size: 3.125rem;
   }
 
   h2 {
-    /* X */
     font-size: 2.25rem;
   }
 
   p {
-    /* X */
     font-size: 1.125rem;
   }
 
   p.subheader {
-    /* X */
     font-size: 1.5rem;
   }
 
-  p.info {
-    /* X */
+  .info-box p {
+    font-size: 1.125rem;
+  }
+
+  .adresse :first-child {
+    font-size: 1.25rem;
+  }
+
+  .abning :first-child {
     font-size: 1.25rem;
   }
 
   p.ol-navn {
-    /* X */
     font-size: 1.75rem;
   }
 
   .ol-beskrivelse p {
-    /* X */
     font-size: 1rem;
   }
 

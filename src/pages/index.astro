@@ -9,10 +9,37 @@ import { Image } from "astro:assets";
 import billede2 from "/src/img/forside-2.0.jpg";
 import billede3 from "/src/img/forside-3.jpg";
 import billede4 from "/src/img/forside-4.jpg";
+import billede5 from "/src/img/forside-5.jpg";
+import billede6 from "/src/img/forside-6.jpg";
+import billede7 from "/src/img/forside-7.jpg";
 ---
 
 <Layout title="Forside">
-  <Headline />
+  <section class="intro">
+    <Headline
+      headline="Væskebalancen - fællesskab og øl i særklasse"
+      text="Velkommen til baren med gylden væske i 20 smukke øl-haner, prøver du dem alle sammen, kan vi ikke love, du ikke bliver udfordret lidt på balancen. Dog kan vi love gode procenter, samvær i særklasse og en endnu mere gylden væskequiz.
+      Kom glad, hos os er der altid plads til dig og dine venner!"
+    />
+
+    <div class="right-side">
+      <img class="wave" src="/assets/illustrations/wave-yellow.svg" alt="" />
+
+      <div class="info-box">
+        <div class="adresse">
+          <p>Adresse</p>
+          <p>Blågårdsgade 21,</p>
+          <p>2200 København N</p>
+        </div>
+        <div class="abning">
+          <p>Åbningstider</p>
+          <p>Mandag-torsdag: 14:00-00:00</p>
+          <p>Fredag-lørdag: 13:00-02:00</p>
+          <p>Søndag: 14:00-21:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <div class="event-teaser">
     <div class="img1">
@@ -24,6 +51,7 @@ import billede4 from "/src/img/forside-4.jpg";
         headline="Sjov og samvær på Væskebalancen"
         text="Her på Væskebalancen går vi vanvittigt meget op i godt fællesskab, så tjek her hvornår vi afholder væskequiz eller fællessang næste gang - og hvis ikke det kunne friste, så har vi altid en væskekryds eller et brætspil, du i stedet kan kaste dig over!"
         btntext="Se mere"
+        link="/events"
       />
     </div>
 
@@ -37,9 +65,47 @@ import billede4 from "/src/img/forside-4.jpg";
       </div>
     </div>
   </div>
+
+  <div class="menu-teaser">
+    <div class="img1">
+      <Image src={billede7} alt="billede af bartender bag ved bar" />
+    </div>
+    <div class="text">
+      <TextAndButton
+        headline="20 haner med forskellige øl "
+        text="Dyk ned i væskebalancens vildt lækre og spændende udvalg af øl, som ofte er udenlandsk og af høj kvalitet. Vi har helt sikkert en øl, du aldrig har prøvet før, men som forkæler dine smagsløg - for hvis vi selv skal sige det, så har vi de allerbedste bryg på tap!"
+        btntext="Se ølkort"
+        link="/olkort"
+      />
+    </div>
+
+    <div class="desk-billeder">
+      <div>
+        <Image class="img2" src={billede6} alt="billede af et glas med øl" />
+      </div>
+
+      <div>
+        <Image class="img3" src={billede5} alt="billede af glas på en hylde" />
+      </div>
+    </div>
+  </div>
 </Layout>
 
 <style>
+  .intro .wave {
+    display: none;
+  }
+
+  .info-box {
+    display: flex;
+    justify-content: space-between;
+    margin-inline: var(--margin-inline-small);
+  }
+
+  .adresse {
+    margin-bottom: 25px;
+  }
+
   img {
     width: 100%;
     height: 100%;
@@ -53,12 +119,41 @@ import billede4 from "/src/img/forside-4.jpg";
     margin-block: 40px 20px;
   }
 
+  .menu-teaser {
+    width: var(--width-mobile);
+    justify-self: center;
+    height: fit-content;
+    margin-block: 40px 20px;
+  }
+
   .desk-billeder {
     display: none;
   }
 
   @media (min-width: 1100px) {
-    .desk-billeder {
+    .intro {
+      display: flex;
+      gap: 300px;
+    }
+
+    .right-side {
+      display: flex;
+    }
+
+    .intro .wave {
+      display: block;
+      height: 300px;
+      width: auto;
+      margin-top: 50px;
+    }
+
+    .info-box {
+      flex-direction: column;
+      justify-content: flex-start;
+      margin-top: 60px;
+    }
+
+    .event-teaser .desk-billeder {
       display: block;
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -67,31 +162,73 @@ import billede4 from "/src/img/forside-4.jpg";
 
     .event-teaser {
       display: grid;
-      grid-template-columns: 1fr 1.3fr;
+      grid-template-columns: 1fr 1.2fr;
       grid-template-rows: 1.5fr 1fr;
       margin-inline: var(--margin-inline-large);
+      margin-block: 0 80px;
       justify-content: center;
       gap: 10px;
     }
 
-    .img1 {
+    .event-teaser .img1 {
       grid-column: 1/2;
       grid-row: 1/3;
     }
 
-    .text {
+    .event-teaser .text {
       grid-column: 2/3;
       grid-row: 1/2;
       width: 100%;
     }
 
-    .desk-billeder {
+    .event-teaser .desk-billeder {
       grid-column: 2/3;
       grid-row: 2/3;
     }
 
-    .img2,
-    .img3 {
+    .event-teaser .img2,
+    .event-teaser .img3 {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+    }
+
+    .menu-teaser .desk-billeder {
+      display: block;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .menu-teaser {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      grid-template-rows: 1.5fr 1fr;
+      margin-inline: var(--margin-inline-large);
+      margin-block: 0;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .menu-teaser .img1 {
+      grid-column: 2/3;
+      grid-row: 1/3;
+    }
+
+    .menu-teaser .text {
+      grid-column: 1/2;
+      grid-row: 1/2;
+      width: 100%;
+    }
+
+    .menu-teaser .desk-billeder {
+      grid-column: 1/2;
+      grid-row: 2/3;
+    }
+
+    .menu-teaser .img2,
+    .menu-teaser .img3 {
       height: 100%;
       width: 100%;
       object-fit: cover;
