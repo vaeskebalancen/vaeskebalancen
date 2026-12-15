@@ -12,7 +12,7 @@ import omos3 from "/src/img/omos-3.1.jpg";
 
 <Layout title="Om Os">
   <div class="omos-collage">
-    <Image class="img1" src={omos1} alt="bartender" />
+    <Image class="omos-collage-1" src={omos1} alt="bartender" />
     <Image src={omos2} alt="bartender" />
   </div>
 
@@ -44,9 +44,10 @@ import omos3 from "/src/img/omos-3.1.jpg";
   .omos-collage {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
+    height: 75vh;
   }
 
-  .img1 {
+  .omos-collage-1 {
     grid-column: 1;
     width: 100%;
     height: auto;

@@ -50,6 +50,7 @@
   --hero-width: 100%;
   --hero-height: ?;
   --hero-frontpage-height: ?;
+  --img-height: 75vh;
 }
 
 /*************** reset ***************/
@@ -153,7 +154,7 @@ p.ol-navn {
 
 header nav a {
   font-family: var(--font-montserrat);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: var(--font-weight-medium);
   line-height: normal;
   letter-spacing: 1px;
