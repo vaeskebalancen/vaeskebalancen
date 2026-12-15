@@ -10,7 +10,11 @@ import Headline from "../components/Headline.astro";
 ---
 
 <Layout title="Sjov & Samvær">
-  <Headline />
+  <Headline
+    headline="Sjov og samvær på Væskebalancen"
+    text={`Her er der sjov og godt samvær for enhver smag! Væskebalancen har alt fra væskequiz, fællessang, brætspil og væskekryds - OG meget snart koncert i den hemmelige bajerbunker. Her går vi aldrig på kompromis med hyggen, læs meget mere om det herunder eller kom selv ned og mærk det.`}
+  />
+
   <div class="section-events">
     <SectionQuiz />
     <SectionSang />

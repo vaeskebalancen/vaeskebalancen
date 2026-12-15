@@ -1,5 +1,87 @@
 ---
 import Layout from "../layout/Layout.astro";
+import "../style/global.css";
+
+import Headline from "../components/Headline.astro";
+
+import { Image } from "astro:assets";
+import omos1 from "/src/img/omos-1.jpg";
+import omos2 from "/src/img/omos-2.jpg";
+import omos3 from "/src/img/omos-3.1.jpg";
 ---
 
-<Layout title="Om Os" />
+<Layout title="Om Os">
+  <div class="omos-collage">
+    <Image class="img1" src={omos1} alt="bartender" />
+    <Image src={omos2} alt="bartender" />
+  </div>
+
+  <Headline
+    headline="Væskebalancen i Blågårdsgade"
+    text={`I april 2023 åbnede vi Væskebalancen i Blågårdsgade, vores første kombinerede bar og ølbutik i København. En gammel drøm, der krævede de helt rigtige lokaler for at gå i opfyldelse. Det hele faldt på plads, da det karakteristiske lokale med kælder stod ledigt i Blågårdsgade i hjertet af den københavnske bydel Nørrebro. På baren har vi 20 haner med et roterende udvalg med noget til enhver smag.`}
+  />
+
+  <div class="omos-grid">
+    <Image src={omos3} alt="bartender" />
+    <div>
+      <h2>Historien bag</h2>
+      <p>
+        Væskebalancen kom til verden under Corona med ønsket om, gennem god
+        service og vejledning, at give kunder gode øl, der kan nydes hjemme. I
+        et lille lokale i Vestergade, Aarhus, opstod Væskebalancen, hvor vi
+        fortsat har vores butik. Hertil er kommet en kælderbar i Jægergaardsgade
+        i Aarhus og en kombineret ølbar og hemmelig ølbutik i Blågaardsgade,
+        København. Om du besøger en af vores barer, vores butik eller køber ind
+        på webshoppen gør vi os umage for at give den bedste mulige service og
+        vejledning. Vi tror nemlig på, at gode øl smager bedst, når de serveres
+        med et smil.
+      </p>
+    </div>
+  </div>
+</Layout>
+
+<style>
+  .omos-collage {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+  }
+
+  .img1 {
+    grid-column: 1;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    align-self: stretch;
+  }
+
+  .omos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-inline: var(--margin-inline-small);
+    background-color: var(--bg-box);
+    padding: 30px;
+    margin: 2rem;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  @media (min-width: 1100px) {
+    .omos-collage {
+      width: 100%;
+    }
+    .omos-grid {
+      margin-inline: var(--margin-inline-large);
+      grid-template-columns: 3fr 1.5fr;
+      width: 90vw;
+      padding: 80px;
+    }
+    .omos-grid p,
+    h2 {
+      padding-inline: 40px;
+    }
+  }
+</style>
