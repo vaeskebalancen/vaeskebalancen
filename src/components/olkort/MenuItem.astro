@@ -1,19 +1,19 @@
 ---
 import "/src/style/global.css";
 
-const { link, nr, name, description, price } = Astro.props;
+const { data } = Astro.props;
 ---
 
-<a href={link}>
+<a href=`/ol/${data.name}`>
   <div class="item">
-    <p class="ol-navn nr">{nr}</p>
+    <p class="ol-navn nr">{data.id}</p>
     <div class="info">
-      <p class="ol-navn">{name}</p>
+      <p class="ol-navn">{data.name}</p>
       <div class="ol-beskrivelse">
         <p>
-          {description} <span> ➛</span>
+          {data.description} <span> ➛</span>
         </p>
-        <p>{price}</p>
+        <p>{data.price} ,-</p>
       </div>
     </div>
   </div>
@@ -52,8 +52,10 @@ const { link, nr, name, description, price } = Astro.props;
 
   a {
     display: flex;
+    justify-content: center;
     width: stretch;
     cursor: pointer;
+    text-decoration: none;
   }
 
   a:hover .ol-navn,
@@ -80,9 +82,13 @@ const { link, nr, name, description, price } = Astro.props;
 
     .item {
       display: flex;
-      width: 494px;
+      width: stretch;
       align-items: center;
       gap: 30px;
+    }
+
+    a {
+      width: 75%;
     }
   }
 </style>
