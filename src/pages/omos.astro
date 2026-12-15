@@ -13,7 +13,7 @@ import omos3 from "/src/img/omos-3.1.jpg";
 <Layout title="Om Os">
   <div class="omos-collage">
     <Image class="omos-collage-1" src={omos1} alt="bartender" />
-    <Image src={omos2} alt="bartender" />
+    <Image class="omos-collage-2" src={omos2} alt="bartender" />
   </div>
 
   <Headline
@@ -44,15 +44,25 @@ import omos3 from "/src/img/omos-3.1.jpg";
   .omos-collage {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
-    height: 75vh;
+    grid-template-rows: 40vh;
   }
 
   .omos-collage-1 {
     grid-column: 1;
+    height: 100%;
     width: 100%;
-    height: auto;
     object-fit: cover;
     align-self: stretch;
+    object-position: center;
+  }
+
+  .omos-collage-2 {
+    grid-column: 2;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    align-self: stretch;
+    object-position: center;
   }
 
   .omos-grid {
@@ -73,6 +83,7 @@ import omos3 from "/src/img/omos-3.1.jpg";
   @media (min-width: 1100px) {
     .omos-collage {
       width: 100%;
+      grid-template-rows: var(--img-height);
     }
     .omos-grid {
       margin-inline: var(--margin-inline-large);

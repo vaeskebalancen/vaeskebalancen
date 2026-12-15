@@ -99,6 +99,7 @@ console.log("beersData", beersData);
   .olkort-collage {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
+    grid-template-rows: 40vh;
   }
   .olkort-collage-1 {
     grid-column: 1;
@@ -106,6 +107,7 @@ console.log("beersData", beersData);
     height: auto;
     object-fit: cover;
     align-self: stretch;
+    object-position: center;
   }
   .olkort-collage-2 {
     grid-column: 2;
@@ -113,6 +115,7 @@ console.log("beersData", beersData);
     height: auto;
     object-fit: cover;
     align-self: stretch;
+    object-position: center;
   }
 
   .olkort-row {
@@ -163,6 +166,10 @@ console.log("beersData", beersData);
   }
 
   @media (min-width: 1100px) {
+    .olkort-collage {
+      grid-template-rows: var(--img-height);
+    }
+
     .menu {
       display: grid;
       grid-template-columns: 1fr 1fr;

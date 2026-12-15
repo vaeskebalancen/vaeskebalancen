@@ -97,13 +97,11 @@ import billede7 from "/src/img/forside-7.jpg";
 </Layout>
 
 <style>
-  .img-hero-box {
-    height: var(--img-height);
-  }
   .img-hero {
     width: 100%;
     object-fit: cover;
     align-self: stretch;
+    object-position: center;
   }
 
   .intro .wave {
@@ -145,6 +143,10 @@ import billede7 from "/src/img/forside-7.jpg";
   }
 
   @media (min-width: 1100px) {
+    .img-hero-box {
+      height: 75vh;
+    }
+
     .intro {
       display: flex;
       gap: 300px;
