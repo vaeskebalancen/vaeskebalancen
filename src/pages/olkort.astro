@@ -6,6 +6,13 @@ import Headline from "../components/Headline.astro";
 import SortButton from "../components/olkort/SortButton.astro";
 import MenuItem from "../components/olkort/MenuItem.astro";
 
+import { Image } from "astro:assets";
+import olkort1 from "/src/img/olkort-1.jpg";
+import olkort2 from "/src/img/olkort-2.jpg";
+import olkort3 from "/src/img/olkort-3.jpg";
+import olkort4 from "/src/img/olkort-4.jpg";
+import olkort5 from "/src/img/olkort-5.jpg";
+
 const apiUrl = "https://vxsggontoyqxgsbmtziq.supabase.co/rest/v1/";
 const beerTableName = "Beers";
 
@@ -25,6 +32,11 @@ console.log("beersData", beersData);
 ---
 
 <Layout title="Ølkort">
+  <div class="olkort-collage">
+    <Image class="olkort-collage-1" src={olkort1} alt="bartender" />
+    <Image class="olkort-collage-2" src={olkort2} alt="bartender" />
+  </div>
+
   <Headline
     headline="20 haner med forskellige øl"
     text={`Her er der øl for enhver smag!
@@ -61,6 +73,11 @@ console.log("beersData", beersData);
         })}
     </article>
   </section>
+  <div class="olkort-row">
+    <Image src={olkort3} alt="bartender" />
+    <Image src={olkort4} alt="bartender" />
+    <Image src={olkort5} alt="bartender" />
+  </div>
 </Layout>
 
 <script>
@@ -79,6 +96,39 @@ console.log("beersData", beersData);
 </script>
 
 <style>
+  .olkort-collage {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+  }
+  .olkort-collage-1 {
+    grid-column: 1;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    align-self: stretch;
+  }
+  .olkort-collage-2 {
+    grid-column: 2;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    align-self: stretch;
+  }
+
+  .olkort-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 10px;
+    justify-content: center;
+    padding: 75px;
+  }
+
+  .olkort-row img {
+    width: 30vw;
+    height: auto;
+  }
+
   .menu {
     display: flex;
     flex-direction: column;
@@ -112,7 +162,7 @@ console.log("beersData", beersData);
     padding: 30px;
   }
 
-  @media (min-width: 1000px) {
+  @media (min-width: 1100px) {
     .menu {
       display: grid;
       grid-template-columns: 1fr 1fr;
