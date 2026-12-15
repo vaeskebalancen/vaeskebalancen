@@ -4,7 +4,8 @@ import "/src/style/global.css";
 const { data } = Astro.props;
 ---
 
-<a href=`/ol/${data.name}`>
+<!-- vi bruger copilot til at finde frem til at vi skal sætte data-type på -->
+<a href=`/ol/${data.name}` data-type={data.type}>
   <div class="item">
     <p class="ol-navn nr">{data.id}</p>
     <div class="info">
@@ -20,6 +21,11 @@ const { data } = Astro.props;
 </a>
 
 <style>
+  /* vi bruger copilot til at finde frem til at vi skal skrive [hidden] */
+  a[hidden] {
+    display: none;
+  }
+
   .ol-beskrivelse {
     display: flex;
     justify-content: space-between;
