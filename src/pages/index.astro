@@ -6,6 +6,7 @@ import Headline from "../components/Headline.astro";
 import TextAndButton from "../components/forside/TextAndButton.astro";
 
 import { Image } from "astro:assets";
+import billede1 from "/src/img/forside-1.jpg";
 import billede2 from "/src/img/forside-2.0.jpg";
 import billede3 from "/src/img/forside-3.jpg";
 import billede4 from "/src/img/forside-4.jpg";
@@ -15,6 +16,10 @@ import billede7 from "/src/img/forside-7.jpg";
 ---
 
 <Layout title="Forside">
+  <div class="img-hero-box">
+    <Image class="img-hero" src={billede1} alt="billede af bartender i bar" />
+  </div>
+
   <section class="intro">
     <Headline
       headline="Væskebalancen - fællesskab og øl i særklasse"
@@ -50,7 +55,7 @@ import billede7 from "/src/img/forside-7.jpg";
         class="test"
         headline="Sjov og samvær på Væskebalancen"
         text="Her på Væskebalancen går vi vanvittigt meget op i godt fællesskab, så tjek her hvornår vi afholder væskequiz eller fællessang næste gang - og hvis ikke det kunne friste, så har vi altid en væskekryds eller et brætspil, du i stedet kan kaste dig over!"
-        btntext="Se mere"
+        btntext="SE MERE"
         link="/events"
       />
     </div>
@@ -74,7 +79,7 @@ import billede7 from "/src/img/forside-7.jpg";
       <TextAndButton
         headline="20 haner med forskellige øl "
         text="Dyk ned i væskebalancens vildt lækre og spændende udvalg af øl, som ofte er udenlandsk og af høj kvalitet. Vi har helt sikkert en øl, du aldrig har prøvet før, men som forkæler dine smagsløg - for hvis vi selv skal sige det, så har vi de allerbedste bryg på tap!"
-        btntext="Se ølkort"
+        btntext="SE ØLKORT"
         link="/olkort"
       />
     </div>
@@ -92,6 +97,15 @@ import billede7 from "/src/img/forside-7.jpg";
 </Layout>
 
 <style>
+  .img-hero-box {
+    height: var(--img-height);
+  }
+  .img-hero {
+    width: 100%;
+    object-fit: cover;
+    align-self: stretch;
+  }
+
   .intro .wave {
     display: none;
   }
