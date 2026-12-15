@@ -24,11 +24,6 @@ const beersData = await beersResponse.json();
 console.log("beersData", beersData);
 ---
 
-<script>
-  {
-  }
-</script>
-
 <Layout title="Ølkort">
   <Headline
     headline="20 haner med forskellige øl"
@@ -45,9 +40,10 @@ console.log("beersData", beersData);
         øltype, du bedst kan lide
       </p>
     </div>
+
     <div class="sorting">
       <div class="all-filter">
-        <SortButton text="ALL" />
+        <SortButton datafilter="All" text="ALL" />
       </div>
       <SortButton datafilter="IPA" text="IPA" />
       <SortButton datafilter="Hvede" text="HVEDE" />
@@ -67,6 +63,21 @@ console.log("beersData", beersData);
   </section>
 </Layout>
 
+<script>
+  // Vi bruger copilot til at hjælpe os med at få filtrering til at fungere. Vi sikrer os at vi forstår koden vi anvender
+  document.querySelectorAll(".sort-btn").forEach((button) => {
+    button.addEventListener("click", buttonKlik);
+  });
+
+  function buttonKlik(event) {
+    const filter = event.currentTarget.dataset.filter;
+
+    document.querySelectorAll(".menu > a").forEach((link) => {
+      link.hidden = filter !== "All" && link.dataset.type !== filter;
+    });
+  }
+</script>
+
 <style>
   .menu {
     display: flex;
@@ -74,6 +85,11 @@ console.log("beersData", beersData);
     justify-self: center;
     width: stretch;
     row-gap: 30px;
+  }
+
+  /* vi bruger copilot til at finde frem til at vi skal skrive [hidden] */
+  .menu > a[hidden] {
+    display: none;
   }
 
   .sorting {
