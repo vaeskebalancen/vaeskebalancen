@@ -40,8 +40,7 @@ const { data } = Astro.props;
     justify-content: center;
     align-items: flex-start;
     gap: 5px;
-    /* elementet må vokse og tage sin del af den ledige plads. */
-    flex-grow: 1;
+    width: 100%;
   }
 
   .nr {
@@ -50,7 +49,6 @@ const { data } = Astro.props;
 
   .item {
     display: flex;
-    /* width: 430px; */
     align-items: center;
     width: stretch;
     gap: 30px;
