@@ -1,27 +1,36 @@
 ---
 import "../style/global.css";
 
-const {} = Astro.props;
+const pathname = Astro.url.pathname;
 ---
 
 <header>
   <a href="/">
     <img src="/assets/Logo.svg" alt="logo" />
   </a>
-  <nav>
+  <nav class="site-nav" aria-label="Hovedmenu">
     <ul class="menu">
       <li>
-        <a class={} href="/olkort">
+        <a
+          href="/olkort"
+          aria-current={pathname === "/olkort" ? "page" : undefined}
+        >
           ØLKORT
         </a>
       </li>
       <li>
-        <a class={} href="/events">
+        <a
+          href="/events"
+          aria-current={pathname === "/events" ? "page" : undefined}
+        >
           SJOV & SAMVÆR
         </a>
       </li>
       <li>
-        <a class={} href="/omos">
+        <a
+          href="/omos"
+          aria-current={pathname === "/omos" ? "page" : undefined}
+        >
           OM OS
         </a>
       </li>
@@ -58,6 +67,10 @@ const {} = Astro.props;
 
   li {
     list-style: none;
+  }
+
+  .site-nav a[aria-current="page"] {
+    color: var(--text-copy-hover);
   }
 
   /*************** burger ***************/

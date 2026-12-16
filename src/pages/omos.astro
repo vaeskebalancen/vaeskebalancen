@@ -11,19 +11,19 @@ import omos3 from "/src/img/omos-3.1.jpg";
 ---
 
 <Layout title="Om Os">
-  <div class="omos-collage">
+  <section class="omos-collage">
     <Image class="omos-collage-1" src={omos1} alt="billede af en øl" />
     <Image class="omos-collage-2" src={omos2} alt="billede af baren" />
-  </div>
+  </section>
 
   <Headline
     headline="Væskebalancen i Blågårdsgade"
     text={`I april 2023 åbnede vi Væskebalancen i Blågårdsgade, vores første kombinerede bar og ølbutik i København. En gammel drøm, der krævede de helt rigtige lokaler for at gå i opfyldelse. Det hele faldt på plads, da det karakteristiske lokale med kælder stod ledigt i Blågårdsgade i hjertet af den københavnske bydel Nørrebro. På baren har vi 20 haner med et roterende udvalg med noget til enhver smag.`}
   />
 
-  <div class="omos-grid">
+  <section class="omos-grid">
     <Image src={omos3} alt="billede af bartender" />
-    <div>
+    <div class="omos-info">
       <h2>Historien bag</h2>
       <p>
         Væskebalancen kom til verden under Corona med ønsket om, gennem god
@@ -37,7 +37,7 @@ import omos3 from "/src/img/omos-3.1.jpg";
         med et smil.
       </p>
     </div>
-  </div>
+  </section>
 </Layout>
 
 <style>
@@ -88,12 +88,12 @@ import omos3 from "/src/img/omos-3.1.jpg";
     .omos-grid {
       margin-inline: var(--margin-inline-large);
       grid-template-columns: 3fr 1.5fr;
+      gap: 60px;
       width: 90vw;
       padding: 80px;
     }
-    .omos-grid p,
-    h2 {
-      padding-inline: 40px;
+    .omos-info h2 {
+      margin-bottom: 20px;
     }
   }
 </style>
