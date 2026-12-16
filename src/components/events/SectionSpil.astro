@@ -59,22 +59,23 @@ import spil from "/src/img/events-9.jpg";
   .spil-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 40px;
   }
 
   .spil-1-text {
     z-index: 1;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
   }
 
   @media (min-width: 1300px) {
     .section-spil {
       width: 90vw;
       justify-self: center;
+      margin-top: 0;
     }
     .spil-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
     }
     .spil-1 {
       display: grid;
