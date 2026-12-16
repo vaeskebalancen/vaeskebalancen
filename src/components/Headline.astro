@@ -4,20 +4,18 @@ import "../style/global.css";
 const { headline, text } = Astro.props;
 ---
 
-<section>
-  <div class="text-wave">
-    <div class="text">
-      <h1>{headline}</h1>
-      <p class="subheader">{text}</p>
-    </div>
-
-    <img
-      class="wave"
-      src="/assets/illustrations/wave-orange.svg"
-      alt="Illustration af en bølge"
-    />
+<div class="text-wave">
+  <div class="text">
+    <h1>{headline}</h1>
+    <p class="subheader">{text}</p>
   </div>
-</section>
+
+  <img
+    class="wave"
+    src="/assets/illustrations/wave-orange.svg"
+    alt="Illustration af en bølge"
+  />
+</div>
 
 <style>
   .text {

@@ -5,7 +5,8 @@ const { headline, text } = Astro.props;
 ---
 
 <div class="box">
-  <div class="content">
+  <div class="content relative">
+    <slot />
     <h2>{headline}</h2>
     <p>{text}</p>
   </div>

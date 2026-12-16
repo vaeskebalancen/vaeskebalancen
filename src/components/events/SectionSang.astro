@@ -6,12 +6,19 @@ import { Image } from "astro:assets";
 import billedesang from "/src/img/events-7.jpg";
 ---
 
-<section class="sang">
+<section class="sang relative">
   <Image src={billedesang} alt="billede af to kvinder, der sidder tæt" />
   <Text
     headline="Fællessang med Leo"
     text="I Januar 2027 indfører vi fællessang den sidste torsdag i måneden. Sang er balsam for sjælen, og her på Væskebalancen vil vi gerne bidrage til selvomsorgen. Ta’ dine favoritter med under armen, smør stemmebåndene og nyd et par timer sammen med os i musikkens tegn. Vi ses!"
-  />
+  >
+    <p class="absolute mobil">
+      HVER SIDSTE TORSDAG
+      <br />
+      <span>I MÅNEDEN</span>
+    </p>
+    <p class="absolute desktop">HVER SIDSTE TORSDAG I MÅNEDEN</p>
+  </Text>
 </section>
 
 <style>
@@ -25,6 +32,21 @@ import billedesang from "/src/img/events-7.jpg";
     align-self: center;
   }
 
+  .absolute.mobil {
+    font-size: 0.75rem;
+    top: -30px;
+    right: -30px;
+  }
+
+  .absolute.desktop {
+    display: none;
+  }
+
+  span {
+    display: block;
+    text-align: right;
+  }
+
   @media (min-width: 1300px) {
     .sang {
       display: grid;
@@ -32,6 +54,38 @@ import billedesang from "/src/img/events-7.jpg";
       gap: 20px;
       width: 90vw;
       margin-top: 0;
+    }
+
+    .absolute.desktop {
+      display: block;
+      font-size: 1.5rem;
+      top: -115px;
+      right: -65px;
+    }
+
+    .absolute.mobil {
+      display: none;
+    }
+  }
+
+  @media (min-width: 1301px) {
+    .absolute.desktop {
+      top: -75px;
+      right: -60px;
+    }
+  }
+
+  @media (min-width: 1500px) {
+    .absolute.desktop {
+      top: -110px;
+      right: -60px;
+    }
+  }
+
+  @media (min-width: 1636px) {
+    .absolute.desktop {
+      top: -135px;
+      right: -60px;
     }
   }
 </style>

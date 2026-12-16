@@ -46,7 +46,13 @@ import billede7 from "/src/img/forside-7.jpg";
     </div>
   </section>
 
-  <section class="event-teaser">
+  <section class="event-teaser relative">
+    <div class="sticker">
+      <p>NYT I 2027</p>
+      <p>KONCERT 6/2</p>
+      <p>Band: Beskidt Service</p>
+    </div>
+
     <div class="img1">
       <Image src={billede2} alt="billede af to mennesker" />
     </div>
@@ -124,6 +130,10 @@ import billede7 from "/src/img/forside-7.jpg";
     object-fit: cover;
   }
 
+  .sticker {
+    display: none;
+  }
+
   .event-teaser {
     width: var(--width-mobile);
     justify-self: center;
@@ -169,6 +179,31 @@ import billede7 from "/src/img/forside-7.jpg";
       margin-top: 60px;
     }
 
+    .sticker {
+      display: block;
+      position: absolute;
+      background-color: var(--bg);
+      border: solid 1px var(--footer-text);
+      border-radius: 50%;
+      padding: 30px 60px;
+      box-shadow: 0 8px 2px rgba(0, 0, 0, 0.5);
+      transform: rotate(13.99deg);
+      right: 10px;
+      top: -100px;
+    }
+
+    .sticker {
+      p {
+        color: var(--footer-text);
+        justify-self: center;
+      }
+    }
+
+    .sticker :nth-child(2) {
+      font-size: 2rem;
+      font-weight: var(--font-weight-semibold);
+    }
+
     .event-teaser .desk-billeder {
       display: block;
       display: grid;
@@ -177,6 +212,7 @@ import billede7 from "/src/img/forside-7.jpg";
     }
 
     .event-teaser {
+      position: relative;
       display: grid;
       grid-template-columns: 1fr 1.2fr;
       grid-template-rows: 1.5fr 1fr;
@@ -248,6 +284,13 @@ import billede7 from "/src/img/forside-7.jpg";
       height: 100%;
       width: 100%;
       object-fit: cover;
+    }
+  }
+
+  @media (min-width: 1400px) {
+    .sticker {
+      right: 20px;
+      top: -50px;
     }
   }
 </style>

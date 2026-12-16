@@ -150,6 +150,49 @@ p.ol-navn {
   letter-spacing: 0.24px;
 }
 
+/*************** fonts media-query ***************/
+
+@media (min-width: 1100px) {
+  /*************** h ***************/
+  h1 {
+    font-size: 3.125rem;
+  }
+
+  h2 {
+    font-size: 2.25rem;
+  }
+
+  /*************** p ***************/
+
+  p {
+    font-size: 1.125rem;
+  }
+
+  p.subheader {
+    font-size: 1.5rem;
+  }
+
+  .info-box p {
+    font-size: 1.125rem;
+  }
+
+  .adresse :first-child {
+    font-size: 1.25rem;
+  }
+
+  .abning :first-child {
+    font-size: 1.25rem;
+  }
+
+  p.ol-navn {
+    font-size: 1.75rem;
+  }
+
+  .ol-beskrivelse p {
+    font-size: 1rem;
+  }
+}
+
 /*************** btn ***************/
 
 header nav a {
@@ -189,45 +232,31 @@ a.btn {
   color: var(--btn-text);
 }
 
-@media (min-width: 1000px) {
-  h1 {
-    font-size: 3.125rem;
-  }
+/*************** btn media-query ***************/
 
-  h2 {
-    font-size: 2.25rem;
-  }
-
-  p {
-    font-size: 1.125rem;
-  }
-
-  p.subheader {
-    font-size: 1.5rem;
-  }
-
-  .info-box p {
-    font-size: 1.125rem;
-  }
-
-  .adresse :first-child {
-    font-size: 1.25rem;
-  }
-
-  .abning :first-child {
-    font-size: 1.25rem;
-  }
-
-  p.ol-navn {
-    font-size: 1.75rem;
-  }
-
-  .ol-beskrivelse p {
-    font-size: 1rem;
-  }
-
+@media (min-width: 1100px) {
   button,
   a.btn {
     font-size: 1.125rem;
+  }
+}
+
+/*************** classes ***************/
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+@media (min-width: 1100px) {
+  .relative {
+    position: relative;
+  }
+
+  .absolute {
+    position: absolute;
   }
 }

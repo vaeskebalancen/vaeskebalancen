@@ -6,12 +6,14 @@ import { Image } from "astro:assets";
 import billedequiz from "/src/img/events-6.jpg";
 ---
 
-<section class="quiz">
+<section class="quiz relative">
   <Image src={billedequiz} alt="billede af quizmaster" />
   <Text
     headline="Væskequiz med Quizmaster Kristoffer"
     text="Ta’ dem du godt kan lide med under armen og kom til væskequiz. Det er gratis, kræver ingen tilmelding og sker hver onsdag fra 20.00 til 22.00. Kom gerne i god tid, så I kan få jer en god plads inden løjerlighederne starter. Og brug for en fordel? Tjek vores Instagram ca. et døgn inden, hvor ugens kategorier offentliggøres, så har du mulighed for at læse lidt op på sagerne. Vi ses!"
-  />
+  >
+    <p class="absolute">HVER ONSDAG KL. 20.00</p>
+  </Text>
 </section>
 
 <style>
@@ -25,6 +27,12 @@ import billedequiz from "/src/img/events-6.jpg";
     align-self: center;
   }
 
+  .absolute {
+    font-size: 0.75rem;
+    top: -30px;
+    right: -30px;
+  }
+
   @media (min-width: 1300px) {
     .quiz {
       display: grid;
@@ -34,6 +42,19 @@ import billedequiz from "/src/img/events-6.jpg";
     }
     .quiz img {
       order: 1;
+    }
+
+    .absolute {
+      font-size: 1.5rem;
+      top: -75px;
+      right: -65px;
+    }
+  }
+
+  @media (min-width: 1701px) {
+    .absolute {
+      top: -130px;
+      right: -60px;
     }
   }
 </style>

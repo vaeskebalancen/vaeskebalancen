@@ -25,10 +25,18 @@ import billede5 from "/src/img/events-5.jpg";
     <Image src={billede5} alt="billede af krydsord" />
   </section>
 
-  <Headline
-    headline="Sjov og samvær på Væskebalancen"
-    text={`Her er der sjov og godt samvær for enhver smag! Væskebalancen har alt fra væskequiz, fællessang, brætspil og væskekryds - OG meget snart koncert i den hemmelige bajerbunker. Her går vi aldrig på kompromis med hyggen, læs meget mere om det herunder eller kom selv ned og mærk det.`}
-  />
+  <section class="relative">
+    <div class="sticker">
+      <p>NYT I 2027</p>
+      <p>KONCERT 6/2</p>
+      <p>Band: Beskidt Service</p>
+    </div>
+
+    <Headline
+      headline="Sjov og samvær på Væskebalancen"
+      text={`Her er der sjov og godt samvær for enhver smag! Væskebalancen har alt fra væskequiz, fællessang, brætspil og væskekryds - OG meget snart koncert i den hemmelige bajerbunker. Her går vi aldrig på kompromis med hyggen, læs meget mere om det herunder eller kom selv ned og mærk det.`}
+    />
+  </section>
 
   <section class="section-events">
     <SectionQuiz />
@@ -61,6 +69,10 @@ import billede5 from "/src/img/events-5.jpg";
     display: none;
   }
 
+  .sticker {
+    display: none;
+  }
+
   .section-events {
     display: flex;
     flex-direction: column;
@@ -85,6 +97,32 @@ import billede5 from "/src/img/events-5.jpg";
 
     .section-events {
       gap: 60px;
+    }
+
+    .sticker {
+      display: block;
+      position: absolute;
+      background-color: var(--bg);
+      border: solid 1px var(--footer-text);
+      border-radius: 50%;
+      padding: 50px 80px;
+      box-shadow: 0 8px 2px rgba(0, 0, 0, 0.5);
+      transform: rotate(13.99deg);
+      right: 50px;
+      top: 60px;
+    }
+
+    .sticker {
+      p {
+        color: var(--footer-text);
+        font-size: 1.5rem;
+        justify-self: center;
+      }
+    }
+
+    .sticker :nth-child(2) {
+      font-size: 2.5rem;
+      font-weight: var(--font-weight-semibold);
     }
   }
 </style>

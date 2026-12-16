@@ -33,6 +33,10 @@ const { beer } = Astro.props;
 ---
 
 <Layout title={beer.name}>
+  <button class="back" aria-label="gå tilbage">
+    ➛
+  </button>
+
   <section>
     <div class="info">
       <h1>{beer.name}</h1>
@@ -64,7 +68,17 @@ const { beer } = Astro.props;
   </section>
 </Layout>
 
+<script>
+  document.querySelector(".back").addEventListener("click", (event) => {
+    window.history.back();
+  });
+</script>
+
 <style>
+  .back {
+    display: none;
+  }
+
   .info {
     background-color: var(--bg-box);
     padding: 40px;
@@ -74,7 +88,7 @@ const { beer } = Astro.props;
   section {
     width: 85vw;
     justify-self: center;
-    margin-block: 50px;
+    margin-top: 100px;
   }
 
   img {
@@ -95,6 +109,20 @@ const { beer } = Astro.props;
   }
 
   @media (min-width: 1100px) {
+    .back {
+      display: block;
+      position: fixed;
+      left: 2%;
+      top: 80px;
+      transform: rotate(180deg);
+
+      font-size: 60px;
+
+      background: none;
+      border-style: none;
+      color: var(--footer-text);
+    }
+
     h1 {
       font-size: 2.5rem;
     }
