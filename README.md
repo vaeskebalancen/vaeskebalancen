@@ -10,6 +10,8 @@ Sitet består af flere sider, hvor brugeren kan:
 - se en liste med øl
 - klikke sig videre til en detaljeside hvor de kan læse om den enkelte øl
 - bruge filtrering til at filtrere i typer af øl
+- læse om Væskebalancen
+- læse om aktiviteter på Væskebalancen
 
 ## Links
 
@@ -67,6 +69,7 @@ project/
 │   │   └── omos.astro
 │   └── styles/
 │       └── global.css
+│
 └── README.md
 
 ```
@@ -79,6 +82,7 @@ project/
 - **events.astro** – viser væskebalancens events
 - **Layout.astro** – fungerer som en skabelon for hjemmesiden. Den indeholder navigation, footer og metadata, så hjemmesidens layout er ensartet på tværs af siderne
 - **global.css** – indeholder variabler af farver og fonts, så udseendet sær ensartet ud gennem siderne
+- **Components.astro** - forskellige sider med hver sit komponent
 
 ---
 
@@ -182,15 +186,11 @@ Vi har tænkt bæredygtighed ind i projektet ved at bruge Astro.
 
 ## Udfordringer undervejs
 
-En af vores udfordringer var at få data fra Rest API’et vist korrekt på siderne.
-Det var også lidt svært at få id med videre i URL’en til detaljesiden.
+Vi havde nogle udfordringer med at få filtreringen til at fungere
 
 **Løsninger:**
 
-- Console.logge data undervejs
-- Teste fetch-kald separat
-- Bruge URLSearchParams
-- Dele opgaverne mere tydeligt i gruppen
+- Det viser sig at vi skulle bruge en anden filtreringsmetode end vi oprindeligt troede
 
 ---
 
@@ -198,9 +198,7 @@ Det var også lidt svært at få id med videre i URL’en til detaljesiden.
 
 Hvis vi skulle arbejde videre med projektet, kunne vi forbedre det ved at tilføje:
 
-- Søgefunktion
-- Error handling
-- Loading state
+- Søgefunktion i ølkortet
 
 ---
 
