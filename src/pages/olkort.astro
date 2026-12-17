@@ -177,7 +177,8 @@ console.log("beersData", beersData);
     .menu {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      grid-template-rows: auto;
+      grid-auto-flow: column;
+      grid-template-rows: repeat(10, auto);
       justify-items: center;
     }
 
