@@ -7,10 +7,9 @@ Vi har lavet et dynamisk website med Astro, hvor indholdet bliver hentet fra Sup
 
 Sitet består af flere sider, hvor brugeren kan:
 
-- se en liste med indhold
-- klikke sig videre til en detaljeside
-- bruge filtrering
-- udfylde en formular
+- se en liste med øl
+- klikke sig videre til en detaljeside hvor de kan læse om den enkelte øl
+- bruge filtrering til at filtrere i typer af øl
 
 ## Links
 
@@ -23,7 +22,7 @@ Sitet består af flere sider, hvor brugeren kan:
 
 ## Projektstruktur
 
-Projektet er opdelt i HTML, CSS og JavaScript-filer.
+Projektet er opdelt i Astro filer - componenter og sider - og én css fil.
 
 ```
 project/
@@ -80,42 +79,6 @@ project/
 - **events.astro** – viser væskebalancens events
 - **Layout.astro** – fungerer som en skabelon for hjemmesiden. Den indeholder navigation, footer og metadata, så hjemmesidens layout er ensartet på tværs af siderne
 - **global.css** – indeholder variabler af farver og fonts, så udseendet sær ensartet ud gennem siderne
-
----
-
-## Hvordan koden fungerer
-
-Vi har opdelt JavaScript, så hver side har sin egen fil.
-
-### index.js
-
-Bruges på forsiden.
-Her bliver indhold vist dynamisk, fx links eller kategorier.
-
-### recipelist.js
-
-Henter data fra Rest API'et og viser en liste med opskrifter på siden.
-
-**Flow:**
-
-1. Siden loader
-2. JavaScript kører
-3. Data hentes fra Rest API
-4. Data bliver gennemgået med loop
-5. HTML bliver indsat i DOM'en
-6. Brugeren kan klikke på en opskrift
-
-### recipedetails.js
-
-Bruges til detaljesiden. Den læser et id fra URL'en og henter derefter den rigtige opskrift fra Rest API'et.
-
-Det gør det muligt at genbruge den samme HTML-side til mange opskrifter. I stedet for at lave én side per opskrift, bruger vi ét id i URL'en til at vise det rigtige indhold.
-
-### form.js
-
-Styrer formularen og validering af inputfelter.
-
-Denne fil bruges til at sikre, at brugeren udfylder formularen korrekt. Det gør formularen mere brugervenlig og mindsker fejl.
 
 ---
 
